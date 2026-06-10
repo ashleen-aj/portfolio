@@ -1,66 +1,35 @@
-# Student Portfolio Website
+# Ashleen AJ — Student Portfolio
 
-A professional, fully responsive student portfolio built with React, Vite, Tailwind CSS, Framer Motion, and React Icons.
+Modern, responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
-## Features
+## Live Demo
 
-- Sticky navigation with active section highlighting
-- Dark / Light mode toggle
-- Typing animation in hero section
-- Animated skill cards with progress indicators
-- Project filtering and featured project styling
-- Contact form with validation
-- Fully responsive (mobile, tablet, desktop)
-- SEO-friendly structure and accessibility best practices
+https://ashleenaj.github.io/student-portfolio/
 
-## Tech Stack
-
-- React 19 + Vite
-- Tailwind CSS v4
-- Framer Motion
-- React Icons
-
-## Getting Started
+## Local Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+## Deploy to GitHub Pages
 
-## Build for Production
+1. Log in to GitHub:
+   ```bash
+   gh auth login
+   ```
 
-```bash
-npm run build
-npm run preview
-```
+2. Push and deploy:
+   ```bash
+   bash scripts/push-to-github.sh
+   ```
 
-## Customization
+3. In each repo on GitHub, go to **Settings → Pages** and set source to **GitHub Actions** (if not auto-enabled).
 
-Edit `src/data/portfolioData.js` to update:
+## Projects
 
-- Personal information and social links
-- About section content
-- Skills and proficiency levels
-- Projects and links
-
-Replace `public/resume.pdf` with your actual resume file.
-
-## Project Structure
-
-```
-src/
-├── components/     # Reusable UI components
-├── context/        # Theme context provider
-├── data/           # Portfolio content data
-├── hooks/          # Custom React hooks
-├── sections/       # Page sections
-├── App.jsx
-├── main.jsx
-└── index.css
-```
-
-## License
-
-MIT
+| Project | GitHub | Live Demo |
+|---------|--------|-----------|
+| Portfolio | [student-portfolio](https://github.com/ashleenaj/student-portfolio) | [View Live](https://ashleenaj.github.io/student-portfolio/) |
+| Return & Refund System | [return-refund-management-system](https://github.com/ashleenaj/return-refund-management-system) | [View Live](https://ashleenaj.github.io/return-refund-management-system/) |
